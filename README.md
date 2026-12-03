@@ -1,6 +1,6 @@
 # Hi there, I'm Kush 👋
 
-🎓 Computer Engineering Student (3rd Year)  
+🎓 Computer Engineering Student (Final Year)  
 📍 Based in India  
 🚀 Passionate about AI, Full Stack Development & Emerging Tech  
 
