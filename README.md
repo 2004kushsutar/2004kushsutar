@@ -11,7 +11,7 @@
 - 💻 Building real-world projects like **AI Translation Studio**, and **AR Navigation**
 - 🤖 Interested in AI, Machine Learning, and System Design
 - 🌱 Currently learning Backend Development + AI Integration
-- 🎯 Goal: Crack internships + build impactful tech products
+- 🎯 Goal: Build impactful tech products
 
 ---
 
