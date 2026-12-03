@@ -25,6 +25,14 @@
 
 ## 📌 Projects
 
+### 🔹 An Explainable Machine Learning-Based Hourly Sepsis Early-Warning System with Temporal Alert Evaluation
+- Built an end-to-end ML pipeline across 40,336 ICU patients (1.55M+ hourly records, 187 features) using patient-wise 
+splits, XGBoost, and Random Forest, achieving 0.8241 AUROC. 
+- Integrated SHAP explainability and temporal alert evaluation to analyze feature attributions, early-warning lead 
+times, and false-alert trade-offs. 
+- Developed an interactive local dashboard (Python, HTML/CSS/JS) to replay ICU patient trajectories with real-time 
+risk scores and SHAP explanations. 
+
 ### 🔹 AI Translation Studio
 - Smart document translator (PDF/DOCX)
 - Preserves formatting & structure
